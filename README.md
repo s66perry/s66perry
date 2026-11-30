@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [Llvm-strings and non-ASCII strings](https://discourse.llvm.org/t/llvm-strings-and-non-ascii-strings/91427?page=2#post_21)
-- [Llvm-strings and non-ASCII strings](https://discourse.llvm.org/t/llvm-strings-and-non-ascii-strings/91427#post_20)
-- [Control flow interfaces and parallelism](https://discourse.llvm.org/t/control-flow-interfaces-and-parallelism/92989#post_10)
-- [Differential fuzzing of the vectorizers and AArch64/RISC-V codegen](https://discourse.llvm.org/t/differential-fuzzing-of-the-vectorizers-and-aarch64-risc-v-codegen/93009#post_1)
-- [[CFP] TritonNext 2027: Talks, Posters and Workshop Proposals — Beijing, January 22–24](https://discourse.llvm.org/t/cfp-tritonnext-2027-talks-posters-and-workshop-proposals-beijing-january-22-24/92950#post_2)
+- [[RFC] Host LLVM formal verification tools as part of LLVM project](https://discourse.llvm.org/t/rfc-host-llvm-formal-verification-tools-as-part-of-llvm-project/92824#post_13)
+- [Looking for Affine dialect reviewers/maintainers](https://discourse.llvm.org/t/looking-for-affine-dialect-reviewers-maintainers/92990#post_8)
+- [[RFC] Function-Level flatten_depth Attribute for Depth-Limited Inlining](https://discourse.llvm.org/t/rfc-function-level-flatten-depth-attribute-for-depth-limited-inlining/89017?page=2#post_21)
+- [LLVM Weekly - #674, November 30th 2026](https://discourse.llvm.org/t/llvm-weekly-674-november-30th-2026/93014#post_1)
+- [[Fuzzing Campaign] Seeking advice on reporting verified MLIR bugs &lpar;6 new bugs on main&rpar;](https://discourse.llvm.org/t/fuzzing-campaign-seeking-advice-on-reporting-verified-mlir-bugs-6-new-bugs-on-main/93013#post_2)
 <!-- DISCOURSE-LLVM:END -->
