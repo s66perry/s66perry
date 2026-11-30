@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [Suggestion to improve InstCombine PR review process](https://discourse.llvm.org/t/suggestion-to-improve-instcombine-pr-review-process/92873#post_3)
+- [[RFC][OpenCL] Defined integer &#39;/&#39; and &#39;%&#39;, and non-fatal UBSan reports for them](https://discourse.llvm.org/t/rfc-opencl-defined-integer-and-and-non-fatal-ubsan-reports-for-them/92493#post_19)
+- [[RFC] CVE coverage campaign](https://discourse.llvm.org/t/rfc-cve-coverage-campaign/92983#post_2)
 - [Control flow interfaces and parallelism](https://discourse.llvm.org/t/control-flow-interfaces-and-parallelism/92989#post_9)
 - [RFC: PR limits for non-committers](https://discourse.llvm.org/t/rfc-pr-limits-for-non-committers/92731?page=4#post_75)
-- [[RFC] Consistent denormal flushing during constant folding](https://discourse.llvm.org/t/rfc-consistent-denormal-flushing-during-constant-folding/92751?page=2#post_23)
-- [[RFC] An intrinsic to query enabled target features after inlining](https://discourse.llvm.org/t/rfc-an-intrinsic-to-query-enabled-target-features-after-inlining/92761#post_18)
-- [[LoopIdiom] Should loop-idiom skip memcpy formation when the trip count has upperbound?](https://discourse.llvm.org/t/loopidiom-should-loop-idiom-skip-memcpy-formation-when-the-trip-count-has-upperbound/92963#post_9)
 <!-- DISCOURSE-LLVM:END -->
