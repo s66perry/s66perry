@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Host LLVM formal verification tools as part of LLVM project](https://discourse.llvm.org/t/rfc-host-llvm-formal-verification-tools-as-part-of-llvm-project/92824#post_13)
-- [Looking for Affine dialect reviewers/maintainers](https://discourse.llvm.org/t/looking-for-affine-dialect-reviewers-maintainers/92990#post_8)
-- [[RFC] Function-Level flatten_depth Attribute for Depth-Limited Inlining](https://discourse.llvm.org/t/rfc-function-level-flatten-depth-attribute-for-depth-limited-inlining/89017?page=2#post_21)
-- [LLVM Weekly - #674, November 30th 2026](https://discourse.llvm.org/t/llvm-weekly-674-november-30th-2026/93014#post_1)
-- [[Fuzzing Campaign] Seeking advice on reporting verified MLIR bugs &lpar;6 new bugs on main&rpar;](https://discourse.llvm.org/t/fuzzing-campaign-seeking-advice-on-reporting-verified-mlir-bugs-6-new-bugs-on-main/93013#post_2)
+- [[RFC] Upgrade Python code formatter](https://discourse.llvm.org/t/rfc-upgrade-python-code-formatter/92966#post_8)
+- [[RFC] Upgrade Python code formatter](https://discourse.llvm.org/t/rfc-upgrade-python-code-formatter/92966#post_7)
+- [[RFC] Upgrade Python code formatter](https://discourse.llvm.org/t/rfc-upgrade-python-code-formatter/92966#post_6)
+- [RFC: Removing the DIA PDB plugin from LLDB](https://discourse.llvm.org/t/rfc-removing-the-dia-pdb-plugin-from-lldb/87827?page=2#post_30)
+- [Can something be done with the &quot;inconsistency in registered CommandLine options&quot; error](https://discourse.llvm.org/t/can-something-be-done-with-the-inconsistency-in-registered-commandline-options-error/1720#post_17)
 <!-- DISCOURSE-LLVM:END -->
