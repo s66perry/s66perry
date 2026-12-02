@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Upgrade Python code formatter](https://discourse.llvm.org/t/rfc-upgrade-python-code-formatter/92966#post_8)
-- [[RFC] Upgrade Python code formatter](https://discourse.llvm.org/t/rfc-upgrade-python-code-formatter/92966#post_7)
-- [[RFC] Upgrade Python code formatter](https://discourse.llvm.org/t/rfc-upgrade-python-code-formatter/92966#post_6)
-- [RFC: Removing the DIA PDB plugin from LLDB](https://discourse.llvm.org/t/rfc-removing-the-dia-pdb-plugin-from-lldb/87827?page=2#post_30)
-- [Can something be done with the &quot;inconsistency in registered CommandLine options&quot; error](https://discourse.llvm.org/t/can-something-be-done-with-the-inconsistency-in-registered-commandline-options-error/1720#post_17)
+- [FOSDEM 2027 LLVM devroom call for presentations](https://discourse.llvm.org/t/fosdem-2027-llvm-devroom-call-for-presentations/92597#post_4)
+- [FOSDEM 2027 LLVM devroom call for presentations](https://discourse.llvm.org/t/fosdem-2027-llvm-devroom-call-for-presentations/92597#post_3)
+- [Looking for Affine dialect reviewers/maintainers](https://discourse.llvm.org/t/looking-for-affine-dialect-reviewers-maintainers/92990#post_13)
+- [[RFC] LastCallToStaticBonus: rebalance a code-size heuristic against runtime performance](https://discourse.llvm.org/t/rfc-lastcalltostaticbonus-rebalance-a-code-size-heuristic-against-runtime-performance/93028#post_4)
+- [FOSDEM 2027 LLVM devroom call for presentations](https://discourse.llvm.org/t/fosdem-2027-llvm-devroom-call-for-presentations/92597#post_2)
 <!-- DISCOURSE-LLVM:END -->
