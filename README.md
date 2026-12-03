@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [FOSDEM 2027 LLVM devroom call for presentations](https://discourse.llvm.org/t/fosdem-2027-llvm-devroom-call-for-presentations/92597#post_4)
-- [FOSDEM 2027 LLVM devroom call for presentations](https://discourse.llvm.org/t/fosdem-2027-llvm-devroom-call-for-presentations/92597#post_3)
-- [Looking for Affine dialect reviewers/maintainers](https://discourse.llvm.org/t/looking-for-affine-dialect-reviewers-maintainers/92990#post_13)
-- [[RFC] LastCallToStaticBonus: rebalance a code-size heuristic against runtime performance](https://discourse.llvm.org/t/rfc-lastcalltostaticbonus-rebalance-a-code-size-heuristic-against-runtime-performance/93028#post_4)
-- [FOSDEM 2027 LLVM devroom call for presentations](https://discourse.llvm.org/t/fosdem-2027-llvm-devroom-call-for-presentations/92597#post_2)
+- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056#post_5)
+- [[RFC] LLVM AI tool policy: AGENTS.md](https://discourse.llvm.org/t/rfc-llvm-ai-tool-policy-agents-md/91712?page=2#post_35)
+- [[RFC] Flang community call that is more convenient for Asian time zones](https://discourse.llvm.org/t/rfc-flang-community-call-that-is-more-convenient-for-asian-time-zones/93049#post_4)
+- [[RFC] Flang community call that is more convenient for Asian time zones](https://discourse.llvm.org/t/rfc-flang-community-call-that-is-more-convenient-for-asian-time-zones/93049#post_3)
+- [[RFC] LLVM AI tool policy: AGENTS.md](https://discourse.llvm.org/t/rfc-llvm-ai-tool-policy-agents-md/91712?page=2#post_34)
 <!-- DISCOURSE-LLVM:END -->
