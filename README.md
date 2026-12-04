@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056#post_9)
-- [[RFC] deprecate and remove affine supervectorizer and loop fusion](https://discourse.llvm.org/t/rfc-deprecate-and-remove-affine-supervectorizer-and-loop-fusion/93069#post_4)
-- [What evidence would justify a target-independent LowerSwitch optimization?](https://discourse.llvm.org/t/what-evidence-would-justify-a-target-independent-lowerswitch-optimization/93071#post_1)
-- [Assembler and Inline Assembly Bugs Found by Fuzzing and Automated Testing](https://discourse.llvm.org/t/assembler-and-inline-assembly-bugs-found-by-fuzzing-and-automated-testing/92917#post_5)
-- [Reviewer needed for LoopBoundSplit miscompile fix &lpar;#233253&rpar;](https://discourse.llvm.org/t/reviewer-needed-for-loopboundsplit-miscompile-fix-233253/93065#post_3)
+- [[RFC][mlir][Linalg][Vector] Fast-math flags on Linalg and Vector ops](https://discourse.llvm.org/t/rfc-mlir-linalg-vector-fast-math-flags-on-linalg-and-vector-ops/92764?page=2#post_24)
+- [Starting a community Floating-Point Working Group](https://discourse.llvm.org/t/starting-a-community-floating-point-working-group/92783#post_16)
+- [[LLD, ELF] Additional `-z` options to control properties of linker-generated symbols](https://discourse.llvm.org/t/lld-elf-additional-z-options-to-control-properties-of-linker-generated-symbols/93077#post_3)
+- [[LLD, ELF] Additional `-z` options to control properties of linker-generated symbols](https://discourse.llvm.org/t/lld-elf-additional-z-options-to-control-properties-of-linker-generated-symbols/93077#post_2)
+- [[RFC] Declare library command line options in TableGen, one struct per library](https://discourse.llvm.org/t/rfc-declare-library-command-line-options-in-tablegen-one-struct-per-library/91877?page=2#post_29)
 <!-- DISCOURSE-LLVM:END -->
