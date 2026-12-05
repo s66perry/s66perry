@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC][mlir][Linalg][Vector] Fast-math flags on Linalg and Vector ops](https://discourse.llvm.org/t/rfc-mlir-linalg-vector-fast-math-flags-on-linalg-and-vector-ops/92764?page=2#post_24)
-- [Starting a community Floating-Point Working Group](https://discourse.llvm.org/t/starting-a-community-floating-point-working-group/92783#post_16)
-- [[LLD, ELF] Additional `-z` options to control properties of linker-generated symbols](https://discourse.llvm.org/t/lld-elf-additional-z-options-to-control-properties-of-linker-generated-symbols/93077#post_3)
-- [[LLD, ELF] Additional `-z` options to control properties of linker-generated symbols](https://discourse.llvm.org/t/lld-elf-additional-z-options-to-control-properties-of-linker-generated-symbols/93077#post_2)
-- [[RFC] Declare library command line options in TableGen, one struct per library](https://discourse.llvm.org/t/rfc-declare-library-command-line-options-in-tablegen-one-struct-per-library/91877?page=2#post_29)
+- [Rust-level memory safety for C and C++ in Clang](https://discourse.llvm.org/t/rust-level-memory-safety-for-c-and-c-in-clang/93081#post_3)
+- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056#post_14)
+- [[RFC] Change MIR to use block arguments instead of phis](https://discourse.llvm.org/t/rfc-change-mir-to-use-block-arguments-instead-of-phis/91657#post_13)
+- [[RFC] Universal CFI](https://discourse.llvm.org/t/rfc-universal-cfi/92955?page=2#post_25)
+- [RFC: Spatial Safety Mode for C++ &lpar;-fspatial-safety&rpar;](https://discourse.llvm.org/t/rfc-spatial-safety-mode-for-c-fspatial-safety/92577#post_11)
 <!-- DISCOURSE-LLVM:END -->
