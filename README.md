@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_2)
+- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_1)
 - [[RFC] LLVM AI tool policy: AGENTS.md](https://discourse.llvm.org/t/rfc-llvm-ai-tool-policy-agents-md/91712?page=2#post_37)
 - [Values of LLVM](https://discourse.llvm.org/t/values-of-llvm/92884#post_20)
 - [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056#post_16)
-- [New alive2 compiler explorer instance](https://discourse.llvm.org/t/new-alive2-compiler-explorer-instance/92604#post_15)
-- [Question about MachineCSE’s PRE and code hoisting](https://discourse.llvm.org/t/question-about-machinecse-s-pre-and-code-hoisting/93094#post_1)
 <!-- DISCOURSE-LLVM:END -->
