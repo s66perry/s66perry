@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_2)
-- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_1)
-- [[RFC] LLVM AI tool policy: AGENTS.md](https://discourse.llvm.org/t/rfc-llvm-ai-tool-policy-agents-md/91712?page=2#post_37)
-- [Values of LLVM](https://discourse.llvm.org/t/values-of-llvm/92884#post_20)
-- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056#post_16)
+- [[ClangIR] Progress Report - Oct &amp; Nov 2026](https://discourse.llvm.org/t/clangir-progress-report-oct-nov-2026/93084#post_2)
+- [Claude Code is LLVM top weekly contributor](https://discourse.llvm.org/t/claude-code-is-llvm-top-weekly-contributor/92991?page=3#post_41)
+- [[RFC][mlir][Linalg][Vector] Fast-math flags on Linalg and Vector ops](https://discourse.llvm.org/t/rfc-mlir-linalg-vector-fast-math-flags-on-linalg-and-vector-ops/92764?page=2#post_26)
+- [[RFC] Stable SSA value naming and a proposed action logging format](https://discourse.llvm.org/t/rfc-stable-ssa-value-naming-and-a-proposed-action-logging-format/93082#post_6)
+- [Claude Code is LLVM top weekly contributor](https://discourse.llvm.org/t/claude-code-is-llvm-top-weekly-contributor/92991?page=2#post_40)
 <!-- DISCOURSE-LLVM:END -->
