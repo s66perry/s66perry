@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Alpha, PA-RISC and IA-64 Linux support in compiler-rt sanitizers &lpar;Peripheral Tier&rpar;](https://discourse.llvm.org/t/rfc-alpha-pa-risc-and-ia-64-linux-support-in-compiler-rt-sanitizers-peripheral-tier/93107#post_1)
-- [[RFC] Stable SSA value naming and a proposed action logging format](https://discourse.llvm.org/t/rfc-stable-ssa-value-naming-and-a-proposed-action-logging-format/93082#post_8)
-- [[ClangIR] Progress Report - Oct &amp; Nov 2026](https://discourse.llvm.org/t/clangir-progress-report-oct-nov-2026/93084#post_3)
-- [[RFC] Stable SSA value naming and a proposed action logging format](https://discourse.llvm.org/t/rfc-stable-ssa-value-naming-and-a-proposed-action-logging-format/93082#post_7)
-- [[ClangIR] Progress Report - Oct &amp; Nov 2026](https://discourse.llvm.org/t/clangir-progress-report-oct-nov-2026/93084#post_2)
+- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_6)
+- [Flang area team](https://discourse.llvm.org/t/flang-area-team/93066#post_6)
+- [[ClangIR] Progress Report - Oct &amp; Nov 2026](https://discourse.llvm.org/t/clangir-progress-report-oct-nov-2026/93084#post_4)
+- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_5)
+- [Removing LoopBoundSplit](https://discourse.llvm.org/t/removing-loopboundsplit/93073#post_2)
 <!-- DISCOURSE-LLVM:END -->
