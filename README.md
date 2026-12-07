@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [[RFC] Alpha, PA-RISC and IA-64 Linux support in compiler-rt sanitizers &lpar;Peripheral Tier&rpar;](https://discourse.llvm.org/t/rfc-alpha-pa-risc-and-ia-64-linux-support-in-compiler-rt-sanitizers-peripheral-tier/93107#post_1)
+- [[RFC] Stable SSA value naming and a proposed action logging format](https://discourse.llvm.org/t/rfc-stable-ssa-value-naming-and-a-proposed-action-logging-format/93082#post_8)
+- [[ClangIR] Progress Report - Oct &amp; Nov 2026](https://discourse.llvm.org/t/clangir-progress-report-oct-nov-2026/93084#post_3)
+- [[RFC] Stable SSA value naming and a proposed action logging format](https://discourse.llvm.org/t/rfc-stable-ssa-value-naming-and-a-proposed-action-logging-format/93082#post_7)
 - [[ClangIR] Progress Report - Oct &amp; Nov 2026](https://discourse.llvm.org/t/clangir-progress-report-oct-nov-2026/93084#post_2)
-- [Claude Code is LLVM top weekly contributor](https://discourse.llvm.org/t/claude-code-is-llvm-top-weekly-contributor/92991?page=3#post_41)
-- [[RFC][mlir][Linalg][Vector] Fast-math flags on Linalg and Vector ops](https://discourse.llvm.org/t/rfc-mlir-linalg-vector-fast-math-flags-on-linalg-and-vector-ops/92764?page=2#post_26)
-- [[RFC] Stable SSA value naming and a proposed action logging format](https://discourse.llvm.org/t/rfc-stable-ssa-value-naming-and-a-proposed-action-logging-format/93082#post_6)
-- [Claude Code is LLVM top weekly contributor](https://discourse.llvm.org/t/claude-code-is-llvm-top-weekly-contributor/92991?page=2#post_40)
 <!-- DISCOURSE-LLVM:END -->
