@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_6)
-- [Flang area team](https://discourse.llvm.org/t/flang-area-team/93066#post_6)
-- [[ClangIR] Progress Report - Oct &amp; Nov 2026](https://discourse.llvm.org/t/clangir-progress-report-oct-nov-2026/93084#post_4)
-- [[RFC] A helper script to inspect the output of a single function in a lit test](https://discourse.llvm.org/t/rfc-a-helper-script-to-inspect-the-output-of-a-single-function-in-a-lit-test/93098#post_5)
-- [Removing LoopBoundSplit](https://discourse.llvm.org/t/removing-loopboundsplit/93073#post_2)
+- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056?page=2#post_24)
+- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056?page=2#post_23)
+- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056?page=2#post_22)
+- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056?page=2#post_21)
+- [RFC: Limiting non-committers to 3 non-draft open PRs](https://discourse.llvm.org/t/rfc-limiting-non-committers-to-3-non-draft-open-prs/93056#post_20)
 <!-- DISCOURSE-LLVM:END -->
