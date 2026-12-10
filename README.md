@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [Status of VE &lpar;NEC SX-Aurora&rpar; backend and buildbot](https://discourse.llvm.org/t/status-of-ve-nec-sx-aurora-backend-and-buildbot/93117#post_3)
-- [[RFC] LLVM AI tool policy: AGENTS.md](https://discourse.llvm.org/t/rfc-llvm-ai-tool-policy-agents-md/91712?page=2#post_38)
-- [[RFC] Multi-level line table support in LLVM](https://discourse.llvm.org/t/rfc-multi-level-line-table-support-in-llvm/91149?page=3#post_60)
-- [[RFC][mlir][Linalg][Vector] Fast-math flags on Linalg and Vector ops](https://discourse.llvm.org/t/rfc-mlir-linalg-vector-fast-math-flags-on-linalg-and-vector-ops/92764?page=2#post_34)
-- [[RFC] Re-use Space for SSA Values in the Coroutine Frame](https://discourse.llvm.org/t/rfc-re-use-space-for-ssa-values-in-the-coroutine-frame/92992#post_7)
+- [Adopt Bloom filters for lldb&#39;s Symtab structures, don&#39;t load symbol tables until a named symbol is needed](https://discourse.llvm.org/t/adopt-bloom-filters-for-lldbs-symtab-structures-dont-load-symbol-tables-until-a-named-symbol-is-needed/93124#post_14)
+- [[RFC][AMDGPU] Deprecating and removing LLVM’s R600/TeraScale backend](https://discourse.llvm.org/t/rfc-amdgpu-deprecating-and-removing-llvm-s-r600-terascale-backend/92840#post_10)
+- [[RFC][AMDGPU] Deprecating and removing LLVM’s R600/TeraScale backend](https://discourse.llvm.org/t/rfc-amdgpu-deprecating-and-removing-llvm-s-r600-terascale-backend/92840#post_9)
+- [Dedicated process to request triage role](https://discourse.llvm.org/t/dedicated-process-to-request-triage-role/93150#post_2)
+- [Dedicated process to request triage role](https://discourse.llvm.org/t/dedicated-process-to-request-triage-role/93150#post_1)
 <!-- DISCOURSE-LLVM:END -->
