@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC][Vector] Do you require &quot;transfers&quot; to/from memref/tensors of vectors?](https://discourse.llvm.org/t/rfc-vector-do-you-require-transfers-to-from-memref-tensors-of-vectors/93177#post_2)
-- [Simplify emitting bug reports, emit them like note tags](https://discourse.llvm.org/t/simplify-emitting-bug-reports-emit-them-like-note-tags/93075#post_4)
-- [[RFC][Vector] Do you require &quot;transfers&quot; to/from memref/tensors of vectors?](https://discourse.llvm.org/t/rfc-vector-do-you-require-transfers-to-from-memref-tensors-of-vectors/93177#post_1)
-- [Learning LLVM basics this month](https://discourse.llvm.org/t/learning-llvm-basics-this-month/93165#post_3)
-- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_4)
+- [[RFC] Default LLVM_LINK_LLVM_DYLIB and LLVM_BUILD_LLVM_DYLIB_VIS on Posix platforms](https://discourse.llvm.org/t/rfc-default-llvm-link-llvm-dylib-and-llvm-build-llvm-dylib-vis-on-posix-platforms/93163#post_5)
+- [[RFC][OpenCL] Support for cl_ext_ocp_mxfp4_mxfp8_types &lpar;OCP MXFP4/MXFP8 types&rpar; in Clang](https://discourse.llvm.org/t/rfc-opencl-support-for-cl-ext-ocp-mxfp4-mxfp8-types-ocp-mxfp4-mxfp8-types-in-clang/93120#post_3)
+- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_6)
+- [Meta: subscribe to LLVM weekly via forum?](https://discourse.llvm.org/t/meta-subscribe-to-llvm-weekly-via-forum/93181#post_1)
+- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_5)
 <!-- DISCOURSE-LLVM:END -->
