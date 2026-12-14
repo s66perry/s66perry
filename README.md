@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Default LLVM_LINK_LLVM_DYLIB and LLVM_BUILD_LLVM_DYLIB_VIS on Posix platforms](https://discourse.llvm.org/t/rfc-default-llvm-link-llvm-dylib-and-llvm-build-llvm-dylib-vis-on-posix-platforms/93163#post_5)
-- [[RFC][OpenCL] Support for cl_ext_ocp_mxfp4_mxfp8_types &lpar;OCP MXFP4/MXFP8 types&rpar; in Clang](https://discourse.llvm.org/t/rfc-opencl-support-for-cl-ext-ocp-mxfp4-mxfp8-types-ocp-mxfp4-mxfp8-types-in-clang/93120#post_3)
-- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_6)
-- [Meta: subscribe to LLVM weekly via forum?](https://discourse.llvm.org/t/meta-subscribe-to-llvm-weekly-via-forum/93181#post_1)
-- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_5)
+- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_11)
+- [[RFC] Make LLVM pass plugins classes inheriting from llvm::PassPlugin](https://discourse.llvm.org/t/rfc-make-llvm-pass-plugins-classes-inheriting-from-llvm-passplugin/93047#post_6)
+- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_10)
+- [[GSoC 2026] Expanding API Notes for C++](https://discourse.llvm.org/t/gsoc-2026-expanding-api-notes-for-c/89638#post_19)
+- [I used Claude Fable 5.2 instead of muir-opt to lower TOSA to LLVM IR](https://discourse.llvm.org/t/i-used-claude-fable-5-2-instead-of-muir-opt-to-lower-tosa-to-llvm-ir/93184#post_7)
 <!-- DISCOURSE-LLVM:END -->
