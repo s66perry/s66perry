@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Fixing incompatibilties of the `x` packet w.r.t. GDB](https://discourse.llvm.org/t/rfc-fixing-incompatibilties-of-the-x-packet-w-r-t-gdb/84288#post_12)
-- [[RFC] Fixing incompatibilties of the `x` packet w.r.t. GDB](https://discourse.llvm.org/t/rfc-fixing-incompatibilties-of-the-x-packet-w-r-t-gdb/84288#post_11)
-- [[RFC] Universal CFI](https://discourse.llvm.org/t/rfc-universal-cfi/92955?page=2#post_32)
-- [LLVM Dev Meeting 2026 SelectionDAG Roundtable Notes](https://discourse.llvm.org/t/llvm-dev-meeting-2026-selectiondag-roundtable-notes/92726#post_3)
-- [LLVM Dev Meeting 2026 SelectionDAG Roundtable Notes](https://discourse.llvm.org/t/llvm-dev-meeting-2026-selectiondag-roundtable-notes/92726#post_2)
+- [[RFC] Communicating Array Extents to LLVM Using llvm.assume.chained](https://discourse.llvm.org/t/rfc-communicating-array-extents-to-llvm-using-llvm-assume-chained/92820?page=2#post_23)
+- [Flang area team](https://discourse.llvm.org/t/flang-area-team/93066#post_7)
+- [[RFC] Communicating Array Extents to LLVM Using llvm.assume.chained](https://discourse.llvm.org/t/rfc-communicating-array-extents-to-llvm-using-llvm-assume-chained/92820?page=2#post_22)
+- [[RFC] Removing the in-process debugger from LLDB on Windows](https://discourse.llvm.org/t/rfc-removing-the-in-process-debugger-from-lldb-on-windows/93215#post_3)
+- [[RFC] Removing the in-process debugger from LLDB on Windows](https://discourse.llvm.org/t/rfc-removing-the-in-process-debugger-from-lldb-on-windows/93215#post_2)
 <!-- DISCOURSE-LLVM:END -->
