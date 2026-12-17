@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [[RFC][mlir][Linalg][Vector] Fast-math flags on Linalg and Vector ops](https://discourse.llvm.org/t/rfc-mlir-linalg-vector-fast-math-flags-on-linalg-and-vector-ops/92764?page=2#post_36)
+- [Board Meeting Minutes – Nov 6, 2026](https://discourse.llvm.org/t/board-meeting-minutes-nov-6-2026/93225#post_1)
+- [[RFC] Process for freeing up some good first issues](https://discourse.llvm.org/t/rfc-process-for-freeing-up-some-good-first-issues/93221#post_4)
+- [[RFC] Removing the in-process debugger from LLDB on Windows](https://discourse.llvm.org/t/rfc-removing-the-in-process-debugger-from-lldb-on-windows/93215#post_5)
 - [Adding time trace profiling to LLDB](https://discourse.llvm.org/t/adding-time-trace-profiling-to-lldb/93159#post_2)
-- [[RFC] Delete ExecutionEngine Interpreter](https://discourse.llvm.org/t/rfc-delete-executionengine-interpreter/91720#post_12)
-- [Request for reviewing PR #243777 and taking it forward](https://discourse.llvm.org/t/request-for-reviewing-pr-243777-and-taking-it-forward/93222#post_2)
-- [[RFC] Process for freeing up some good first issues](https://discourse.llvm.org/t/rfc-process-for-freeing-up-some-good-first-issues/93221#post_3)
-- [[RFC] Add new IR for total-order floating-point comparison](https://discourse.llvm.org/t/rfc-add-new-ir-for-total-order-floating-point-comparison/93223#post_1)
 <!-- DISCOURSE-LLVM:END -->
