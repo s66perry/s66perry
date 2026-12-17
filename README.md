@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [[RFC] Forming a Massive Binaries Working Group in LLD](https://discourse.llvm.org/t/rfc-forming-a-massive-binaries-working-group-in-lld/91031?page=3#post_47)
+- [Monthly LLVM libc meeting](https://discourse.llvm.org/t/monthly-llvm-libc-meeting/74259?page=5#post_84)
 - [Control flow interfaces and parallelism](https://discourse.llvm.org/t/control-flow-interfaces-and-parallelism/92989?page=2#post_22)
 - [Which artifacts of Buildbot llvm-test-suite runs do people actually use?](https://discourse.llvm.org/t/which-artifacts-of-buildbot-llvm-test-suite-runs-do-people-actually-use/93202#post_4)
 - [No suggestions for invalid member functions disabled with std::enable_if/requires](https://discourse.llvm.org/t/no-suggestions-for-invalid-member-functions-disabled-with-std-enable-if-requires/93214#post_2)
-- [Llvm-strings and non-ASCII strings](https://discourse.llvm.org/t/llvm-strings-and-non-ascii-strings/91427?page=2#post_31)
-- [Llvm-strings and non-ASCII strings](https://discourse.llvm.org/t/llvm-strings-and-non-ascii-strings/91427?page=2#post_30)
 <!-- DISCOURSE-LLVM:END -->
