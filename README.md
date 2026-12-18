@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Upgrade Python code formatter](https://discourse.llvm.org/t/rfc-upgrade-python-code-formatter/92966#post_19)
-- [Claude Code is LLVM top weekly contributor](https://discourse.llvm.org/t/claude-code-is-llvm-top-weekly-contributor/92991?page=3#post_45)
-- [Adding time trace profiling to LLDB](https://discourse.llvm.org/t/adding-time-trace-profiling-to-lldb/93159#post_3)
-- [Revisiting LLVM&#39;s development practices](https://discourse.llvm.org/t/revisiting-llvms-development-practices/92763#post_2)
-- [Fortnightly LLVM libc math library meeting](https://discourse.llvm.org/t/fortnightly-llvm-libc-math-library-meeting/89166?page=2#post_26)
+- [Upstreaming new backend for educational word-addressable ISA](https://discourse.llvm.org/t/upstreaming-new-backend-for-educational-word-addressable-isa/93234#post_2)
+- [2026 LLVM-libc Year in Review](https://discourse.llvm.org/t/2026-llvm-libc-year-in-review/93235#post_1)
+- [Upstreaming new backend for educational word-addressable ISA](https://discourse.llvm.org/t/upstreaming-new-backend-for-educational-word-addressable-isa/93234#post_1)
+- [[RFC] Add new IR for total-order floating-point comparison](https://discourse.llvm.org/t/rfc-add-new-ir-for-total-order-floating-point-comparison/93223#post_6)
+- [Growing an LLDB Language Plugin API](https://discourse.llvm.org/t/growing-an-lldb-language-plugin-api/92504#post_11)
 <!-- DISCOURSE-LLVM:END -->
