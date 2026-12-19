@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [[RFC] Address spaces: breakpoint, watchpoint and threads that share an address space](https://discourse.llvm.org/t/rfc-address-spaces-breakpoint-watchpoint-and-threads-that-share-an-address-space/93237#post_1)
+- [MLIR pass timeline visualizer](https://discourse.llvm.org/t/mlir-pass-timeline-visualizer/93236#post_1)
+- [Upstreaming new backend for educational word-addressable ISA](https://discourse.llvm.org/t/upstreaming-new-backend-for-educational-word-addressable-isa/93234#post_5)
 - [Upstreaming new backend for educational word-addressable ISA](https://discourse.llvm.org/t/upstreaming-new-backend-for-educational-word-addressable-isa/93234#post_4)
 - [Upstreaming new backend for educational word-addressable ISA](https://discourse.llvm.org/t/upstreaming-new-backend-for-educational-word-addressable-isa/93234#post_3)
-- [Upstreaming new backend for educational word-addressable ISA](https://discourse.llvm.org/t/upstreaming-new-backend-for-educational-word-addressable-isa/93234#post_2)
-- [2026 LLVM-libc Year in Review](https://discourse.llvm.org/t/2026-llvm-libc-year-in-review/93235#post_1)
-- [Upstreaming new backend for educational word-addressable ISA](https://discourse.llvm.org/t/upstreaming-new-backend-for-educational-word-addressable-isa/93234#post_1)
 <!-- DISCOURSE-LLVM:END -->
