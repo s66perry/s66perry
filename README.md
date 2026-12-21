@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Generate LLVM and MLIR enums from shared TableGen records](https://discourse.llvm.org/t/rfc-generate-llvm-and-mlir-enums-from-shared-tablegen-records/93206#post_9)
-- [[RFC] Flang community call that is more convenient for Asian time zones](https://discourse.llvm.org/t/rfc-flang-community-call-that-is-more-convenient-for-asian-time-zones/93049#post_7)
-- [[RFC] Separate register descriptions from saved register layouts](https://discourse.llvm.org/t/rfc-separate-register-descriptions-from-saved-register-layouts/93249#post_1)
-- [LLD &lpar;COFF&rpar; performance optimizations to upstream](https://discourse.llvm.org/t/lld-coff-performance-optimizations-to-upstream/93248#post_1)
-- [[RFC] Freestanding Support in libc++ and libc++abi](https://discourse.llvm.org/t/rfc-freestanding-support-in-libc-and-libc-abi/93246#post_1)
+- [[RFC][MLIR] Declarative Op verification rules](https://discourse.llvm.org/t/rfc-mlir-declarative-op-verification-rules/93252#post_2)
+- [Source Matching and Rewriting in MLIR &lpar;CIR and FIR&rpar;](https://discourse.llvm.org/t/source-matching-and-rewriting-in-mlir-cir-and-fir/91771#post_7)
+- [[SelectionDAG] Support folding srem&lpar;x, d&rpar; == c &lpar;c != 0&rpar;](https://discourse.llvm.org/t/selectiondag-support-folding-srem-x-d-c-c-0/93255#post_1)
+- [The generic MLIR mem2reg pass doesn&#39;t seem work on non-flattened ClandIR](https://discourse.llvm.org/t/the-generic-mlir-mem2reg-pass-doesnt-seem-work-on-non-flattened-clandir/93240#post_3)
+- [[LoopIdiom] Should loop-idiom skip memcpy formation when the trip count has upperbound?](https://discourse.llvm.org/t/loopidiom-should-loop-idiom-skip-memcpy-formation-when-the-trip-count-has-upperbound/92963#post_12)
 <!-- DISCOURSE-LLVM:END -->
