@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [[BOLT] In-place data reordering](https://discourse.llvm.org/t/bolt-in-place-data-reordering/93140#post_5)
+- [LSDA generation and call-site entries](https://discourse.llvm.org/t/lsda-generation-and-call-site-entries/93257#post_3)
+- [[RFC] Separate register descriptions from saved register layouts](https://discourse.llvm.org/t/rfc-separate-register-descriptions-from-saved-register-layouts/93249#post_2)
+- [Seeking advice on reporting ~100 MLIR bugs found by an automated testing tool](https://discourse.llvm.org/t/seeking-advice-on-reporting-100-mlir-bugs-found-by-an-automated-testing-tool/92920?page=2#post_24)
 - [Production buildbot will be down for migration to 4.x on December 21, 2026 starting from 5:00 PM PST](https://discourse.llvm.org/t/production-buildbot-will-be-down-for-migration-to-4-x-on-december-21-2026-starting-from-5-00-pm-pst/93259#post_1)
-- [[RFC] Add new IR for total-order floating-point comparison](https://discourse.llvm.org/t/rfc-add-new-ir-for-total-order-floating-point-comparison/93223#post_9)
-- [The generic MLIR mem2reg pass doesn&#39;t seem work on non-flattened ClandIR](https://discourse.llvm.org/t/the-generic-mlir-mem2reg-pass-doesnt-seem-work-on-non-flattened-clandir/93240#post_4)
-- [[RFC] A directive to set the alignment of variables in flang](https://discourse.llvm.org/t/rfc-a-directive-to-set-the-alignment-of-variables-in-flang/92619#post_8)
-- [LLVM Weekly - #677, December 21st 2026](https://discourse.llvm.org/t/llvm-weekly-677-december-21st-2026/93258#post_1)
 <!-- DISCOURSE-LLVM:END -->
