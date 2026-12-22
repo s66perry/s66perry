@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC][MLIR] Declarative Op verification rules](https://discourse.llvm.org/t/rfc-mlir-declarative-op-verification-rules/93252#post_2)
-- [Source Matching and Rewriting in MLIR &lpar;CIR and FIR&rpar;](https://discourse.llvm.org/t/source-matching-and-rewriting-in-mlir-cir-and-fir/91771#post_7)
-- [[SelectionDAG] Support folding srem&lpar;x, d&rpar; == c &lpar;c != 0&rpar;](https://discourse.llvm.org/t/selectiondag-support-folding-srem-x-d-c-c-0/93255#post_1)
-- [The generic MLIR mem2reg pass doesn&#39;t seem work on non-flattened ClandIR](https://discourse.llvm.org/t/the-generic-mlir-mem2reg-pass-doesnt-seem-work-on-non-flattened-clandir/93240#post_3)
-- [[LoopIdiom] Should loop-idiom skip memcpy formation when the trip count has upperbound?](https://discourse.llvm.org/t/loopidiom-should-loop-idiom-skip-memcpy-formation-when-the-trip-count-has-upperbound/92963#post_12)
+- [Production buildbot will be down for migration to 4.x on December 21, 2026 starting from 5:00 PM PST](https://discourse.llvm.org/t/production-buildbot-will-be-down-for-migration-to-4-x-on-december-21-2026-starting-from-5-00-pm-pst/93259#post_1)
+- [[RFC] Add new IR for total-order floating-point comparison](https://discourse.llvm.org/t/rfc-add-new-ir-for-total-order-floating-point-comparison/93223#post_9)
+- [The generic MLIR mem2reg pass doesn&#39;t seem work on non-flattened ClandIR](https://discourse.llvm.org/t/the-generic-mlir-mem2reg-pass-doesnt-seem-work-on-non-flattened-clandir/93240#post_4)
+- [[RFC] A directive to set the alignment of variables in flang](https://discourse.llvm.org/t/rfc-a-directive-to-set-the-alignment-of-variables-in-flang/92619#post_8)
+- [LLVM Weekly - #677, December 21st 2026](https://discourse.llvm.org/t/llvm-weekly-677-december-21st-2026/93258#post_1)
 <!-- DISCOURSE-LLVM:END -->
