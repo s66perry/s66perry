@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Separate register descriptions from saved register layouts](https://discourse.llvm.org/t/rfc-separate-register-descriptions-from-saved-register-layouts/93249#post_5)
-- [[RFC] Separate register descriptions from saved register layouts](https://discourse.llvm.org/t/rfc-separate-register-descriptions-from-saved-register-layouts/93249#post_4)
-- [RFC: [flang] Emit &quot;error:&quot; for warnings promoted by -Werror](https://discourse.llvm.org/t/rfc-flang-emit-error-for-warnings-promoted-by-werror/93273#post_3)
-- [PDX Area December 2026 social](https://discourse.llvm.org/t/pdx-area-december-2026-social/93118#post_2)
-- [[RFC] LLVM_LINK_LLVM_DYLIB should default to ON on Posix platforms](https://discourse.llvm.org/t/rfc-llvm-link-llvm-dylib-should-default-to-on-on-posix-platforms/85908?page=4#post_79)
+- [Claude Code is LLVM top weekly contributor](https://discourse.llvm.org/t/claude-code-is-llvm-top-weekly-contributor/92991?page=3#post_46)
+- [RFC: [flang] Emit &quot;error:&quot; for warnings promoted by -Werror](https://discourse.llvm.org/t/rfc-flang-emit-error-for-warnings-promoted-by-werror/93273#post_5)
+- [[RFC][SCF] replaceWithAdditionalYields for scf.if, scf.index_switch, scf.while](https://discourse.llvm.org/t/rfc-scf-replacewithadditionalyields-for-scf-if-scf-index-switch-scf-while/93212#post_2)
+- [[RFC] Add new IR for total-order floating-point comparison](https://discourse.llvm.org/t/rfc-add-new-ir-for-total-order-floating-point-comparison/93223#post_14)
+- [[LoopIdiom] Should loop-idiom skip memcpy formation when the trip count has upperbound?](https://discourse.llvm.org/t/loopidiom-should-loop-idiom-skip-memcpy-formation-when-the-trip-count-has-upperbound/92963#post_14)
 <!-- DISCOURSE-LLVM:END -->
