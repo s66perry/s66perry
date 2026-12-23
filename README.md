@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [Claude Code is LLVM top weekly contributor](https://discourse.llvm.org/t/claude-code-is-llvm-top-weekly-contributor/92991?page=3#post_46)
-- [RFC: [flang] Emit &quot;error:&quot; for warnings promoted by -Werror](https://discourse.llvm.org/t/rfc-flang-emit-error-for-warnings-promoted-by-werror/93273#post_5)
-- [[RFC][SCF] replaceWithAdditionalYields for scf.if, scf.index_switch, scf.while](https://discourse.llvm.org/t/rfc-scf-replacewithadditionalyields-for-scf-if-scf-index-switch-scf-while/93212#post_2)
-- [[RFC] Add new IR for total-order floating-point comparison](https://discourse.llvm.org/t/rfc-add-new-ir-for-total-order-floating-point-comparison/93223#post_14)
-- [[LoopIdiom] Should loop-idiom skip memcpy formation when the trip count has upperbound?](https://discourse.llvm.org/t/loopidiom-should-loop-idiom-skip-memcpy-formation-when-the-trip-count-has-upperbound/92963#post_14)
+- [LLD &lpar;COFF&rpar; performance optimizations to upstream](https://discourse.llvm.org/t/lld-coff-performance-optimizations-to-upstream/93248#post_4)
+- [[RFC] Separate register descriptions from saved register layouts](https://discourse.llvm.org/t/rfc-separate-register-descriptions-from-saved-register-layouts/93249#post_6)
+- [[RFC] Make INLINEASM_BR a terminator again](https://discourse.llvm.org/t/rfc-make-inlineasm-br-a-terminator-again/92967#post_12)
+- [Coordinating fuzzer-found Clang/LLVM bug reports from an academic fuzzing project](https://discourse.llvm.org/t/coordinating-fuzzer-found-clang-llvm-bug-reports-from-an-academic-fuzzing-project/93283#post_3)
+- [Source Matching and Rewriting in MLIR &lpar;CIR and FIR&rpar;](https://discourse.llvm.org/t/source-matching-and-rewriting-in-mlir-cir-and-fir/91771#post_8)
 <!-- DISCOURSE-LLVM:END -->
