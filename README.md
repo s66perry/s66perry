@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
+- [Should ClangIR stay on MLIR? Numbers from a version without it](https://discourse.llvm.org/t/should-clangir-stay-on-mlir-numbers-from-a-version-without-it/93305#post_9)
+- [Many MLIR talks require access permission](https://discourse.llvm.org/t/many-mlir-talks-require-access-permission/93321#post_1)
 - [Should ClangIR stay on MLIR? Numbers from a version without it](https://discourse.llvm.org/t/should-clangir-stay-on-mlir-numbers-from-a-version-without-it/93305#post_8)
 - [RFC: Forming a Working Group on Formal Specification for LLVM](https://discourse.llvm.org/t/rfc-forming-a-working-group-on-formal-specification-for-llvm/89056#post_13)
 - [[RFC] Generate LLVM and MLIR enums from shared TableGen records](https://discourse.llvm.org/t/rfc-generate-llvm-and-mlir-enums-from-shared-tablegen-records/93206#post_10)
-- [Llvm-zorg migration to buildbot v4.3](https://discourse.llvm.org/t/llvm-zorg-migration-to-buildbot-v4-3/91077#post_5)
-- [[RFC] Incrementally Enabling the NewPM for CodeGen](https://discourse.llvm.org/t/rfc-incrementally-enabling-the-newpm-for-codegen/91410#post_15)
 <!-- DISCOURSE-LLVM:END -->
