@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Honour the soft float-abi module flag on x86-64 and AArch64](https://discourse.llvm.org/t/rfc-honour-the-soft-float-abi-module-flag-on-x86-64-and-aarch64/93335#post_2)
-- [RFC: [flang] Emit &quot;error:&quot; for warnings promoted by -Werror](https://discourse.llvm.org/t/rfc-flang-emit-error-for-warnings-promoted-by-werror/93273#post_6)
-- [[RFC] Stable module partitioning for incremental distributed ThinLTO](https://discourse.llvm.org/t/rfc-stable-module-partitioning-for-incremental-distributed-thinlto/93315#post_4)
-- [[RFC] Stable module partitioning for incremental distributed ThinLTO](https://discourse.llvm.org/t/rfc-stable-module-partitioning-for-incremental-distributed-thinlto/93315#post_3)
-- [[Fuzzing Campaign] Seeking advice on reporting verified MLIR bugs &lpar;6 new bugs on main&rpar;](https://discourse.llvm.org/t/fuzzing-campaign-seeking-advice-on-reporting-verified-mlir-bugs-6-new-bugs-on-main/93013#post_8)
+- [[RFC] Add new IR for total-order floating-point comparison](https://discourse.llvm.org/t/rfc-add-new-ir-for-total-order-floating-point-comparison/93223#post_15)
+- [[RFC] Honour the soft float-abi module flag on x86-64 and AArch64](https://discourse.llvm.org/t/rfc-honour-the-soft-float-abi-module-flag-on-x86-64-and-aarch64/93335#post_3)
+- [[RFC]: Update tables within libcxx&#39;s `&lt;format&gt;`to Unicode 18](https://discourse.llvm.org/t/rfc-update-tables-within-libcxxs-format-to-unicode-18/93341#post_1)
+- [Coordinating fuzzer-found Clang/LLVM bug reports from an academic fuzzing project](https://discourse.llvm.org/t/coordinating-fuzzer-found-clang-llvm-bug-reports-from-an-academic-fuzzing-project/93283#post_5)
+- [Should ClangIR stay on MLIR? Numbers from a version without it](https://discourse.llvm.org/t/should-clangir-stay-on-mlir-numbers-from-a-version-without-it/93305#post_10)
 <!-- DISCOURSE-LLVM:END -->
