@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [Should ClangIR stay on MLIR? Numbers from a version without it](https://discourse.llvm.org/t/should-clangir-stay-on-mlir-numbers-from-a-version-without-it/93305#post_12)
-- [Premerge &quot;Build and Test macOS arm64&quot; jobs not starting &lpar;stuck in queue&rpar;](https://discourse.llvm.org/t/premerge-build-and-test-macos-arm64-jobs-not-starting-stuck-in-queue/93342#post_3)
-- [Premerge &quot;Build and Test macOS arm64&quot; jobs not starting &lpar;stuck in queue&rpar;](https://discourse.llvm.org/t/premerge-build-and-test-macos-arm64-jobs-not-starting-stuck-in-queue/93342#post_2)
-- [Should ClangIR stay on MLIR? Numbers from a version without it](https://discourse.llvm.org/t/should-clangir-stay-on-mlir-numbers-from-a-version-without-it/93305#post_11)
-- [Premerge &quot;Build and Test macOS arm64&quot; jobs not starting &lpar;stuck in queue&rpar;](https://discourse.llvm.org/t/premerge-build-and-test-macos-arm64-jobs-not-starting-stuck-in-queue/93342#post_1)
+- [[RFC] Add a small SIMD abstraction to LLVM Support library](https://discourse.llvm.org/t/rfc-add-a-small-simd-abstraction-to-llvm-support-library/91627#post_8)
+- [[RFC]: Update tables within libcxx&#39;s `&lt;format&gt;`to Unicode 18](https://discourse.llvm.org/t/rfc-update-tables-within-libcxxs-format-to-unicode-18/93341#post_3)
+- [[RFC]: Update tables within libcxx&#39;s `&lt;format&gt;`to Unicode 18](https://discourse.llvm.org/t/rfc-update-tables-within-libcxxs-format-to-unicode-18/93341#post_2)
+- [RFC: Raise the minimum compiler requirements to move toward C++20](https://discourse.llvm.org/t/rfc-raise-the-minimum-compiler-requirements-to-move-toward-c-20/88894?page=2#post_29)
+- [Seeking advice on reporting ~100 MLIR bugs found by an automated testing tool](https://discourse.llvm.org/t/seeking-advice-on-reporting-100-mlir-bugs-found-by-an-automated-testing-tool/92920?page=2#post_26)
 <!-- DISCOURSE-LLVM:END -->
