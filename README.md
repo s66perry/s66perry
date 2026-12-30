@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] ValueBoundsOpInterface: Compute bounds of index values/dyn. dim. sizes](https://discourse.llvm.org/t/rfc-valueboundsopinterface-compute-bounds-of-index-values-dyn-dim-sizes/69174#post_10)
-- [Experiment Sharing: Converting clang to C++20 Named Modules](https://discourse.llvm.org/t/experiment-sharing-converting-clang-to-c-20-named-modules/93352#post_2)
-- [Experiment Sharing: Converting clang to C++20 Named Modules](https://discourse.llvm.org/t/experiment-sharing-converting-clang-to-c-20-named-modules/93352#post_1)
-- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_8)
-- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_7)
+- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_12)
+- [[RFC] [clangd] TLS and Kerberos auth for remote index client](https://discourse.llvm.org/t/rfc-clangd-tls-and-kerberos-auth-for-remote-index-client/91413#post_10)
+- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_11)
+- [Interested in LLVM and GSoC 2027](https://discourse.llvm.org/t/interested-in-llvm-and-gsoc-2027/93164#post_18)
+- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_10)
 <!-- DISCOURSE-LLVM:END -->
