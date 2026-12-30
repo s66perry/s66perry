@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [[RFC] Add a small SIMD abstraction to LLVM Support library](https://discourse.llvm.org/t/rfc-add-a-small-simd-abstraction-to-llvm-support-library/91627#post_8)
-- [[RFC]: Update tables within libcxx&#39;s `&lt;format&gt;`to Unicode 18](https://discourse.llvm.org/t/rfc-update-tables-within-libcxxs-format-to-unicode-18/93341#post_3)
-- [[RFC]: Update tables within libcxx&#39;s `&lt;format&gt;`to Unicode 18](https://discourse.llvm.org/t/rfc-update-tables-within-libcxxs-format-to-unicode-18/93341#post_2)
-- [RFC: Raise the minimum compiler requirements to move toward C++20](https://discourse.llvm.org/t/rfc-raise-the-minimum-compiler-requirements-to-move-toward-c-20/88894?page=2#post_29)
-- [Seeking advice on reporting ~100 MLIR bugs found by an automated testing tool](https://discourse.llvm.org/t/seeking-advice-on-reporting-100-mlir-bugs-found-by-an-automated-testing-tool/92920?page=2#post_26)
+- [[RFC] ValueBoundsOpInterface: Compute bounds of index values/dyn. dim. sizes](https://discourse.llvm.org/t/rfc-valueboundsopinterface-compute-bounds-of-index-values-dyn-dim-sizes/69174#post_10)
+- [Experiment Sharing: Converting clang to C++20 Named Modules](https://discourse.llvm.org/t/experiment-sharing-converting-clang-to-c-20-named-modules/93352#post_2)
+- [Experiment Sharing: Converting clang to C++20 Named Modules](https://discourse.llvm.org/t/experiment-sharing-converting-clang-to-c-20-named-modules/93352#post_1)
+- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_8)
+- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_7)
 <!-- DISCOURSE-LLVM:END -->
