@@ -11,9 +11,9 @@ You can click the Preview link to take a look at your changes.
 ### 📕 Latest LLVM Discourse Posts
 
 <!-- DISCOURSE-LLVM:START -->
-- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_13)
-- [Coordinating ~100 small compile-time NFC patches &lpar;-10% opt -O3 on Rust&rpar;](https://discourse.llvm.org/t/coordinating-100-small-compile-time-nfc-patches-10-opt-o3-on-rust/93358#post_4)
-- [[RFC] Strengthening LLVM’s newcomer contribution workflow: fuzzer-generated issues, AI use, and reviewer support](https://discourse.llvm.org/t/rfc-strengthening-llvm-s-newcomer-contribution-workflow-fuzzer-generated-issues-ai-use-and-reviewer-support/92718#post_6)
-- [What exactly must LLVM optimizations preserve for volatile memory accesses?](https://discourse.llvm.org/t/what-exactly-must-llvm-optimizations-preserve-for-volatile-memory-accesses/93366#post_7)
-- [[RFC] Strengthening LLVM’s newcomer contribution workflow: fuzzer-generated issues, AI use, and reviewer support](https://discourse.llvm.org/t/rfc-strengthening-llvm-s-newcomer-contribution-workflow-fuzzer-generated-issues-ai-use-and-reviewer-support/92718#post_5)
+- [[fuzzing campaign] Miscompiles, crashes and hangs in x86 CodeGen and the scalar passes: plan for 21 reports](https://discourse.llvm.org/t/fuzzing-campaign-miscompiles-crashes-and-hangs-in-x86-codegen-and-the-scalar-passes-plan-for-21-reports/93376#post_1)
+- [[Fuzzing Campaign] Fuzzing LLVM with UB-free C/C++ programs](https://discourse.llvm.org/t/fuzzing-campaign-fuzzing-llvm-with-ub-free-c-c-programs/93375#post_1)
+- [[RISC-V] Heads-up before I file more RISC-V bugs](https://discourse.llvm.org/t/risc-v-heads-up-before-i-file-more-risc-v-bugs/93349#post_6)
+- [Experience report: Building clang and lld with ftlc](https://discourse.llvm.org/t/experience-report-building-clang-and-lld-with-ftlc/93344#post_14)
+- [[RISC-V] Heads-up before I file more RISC-V bugs](https://discourse.llvm.org/t/risc-v-heads-up-before-i-file-more-risc-v-bugs/93349#post_5)
 <!-- DISCOURSE-LLVM:END -->
